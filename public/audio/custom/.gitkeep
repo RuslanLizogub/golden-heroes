@@ -1,0 +1,2 @@
+# Place an optional authorized local golden.mp3 file here for local development.
+# Audio files in this directory are excluded from Git by .gitignore.

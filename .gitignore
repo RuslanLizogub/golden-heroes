@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.DS_Store
+*.log
+.env
+.env.*
+# Exclude private user-supplied music from public repository
+public/audio/custom/*.mp3
+public/audio/custom/*.wav
+public/audio/custom/*.ogg
+public/audio/custom/*.m4a
+!public/audio/custom/.gitkeep

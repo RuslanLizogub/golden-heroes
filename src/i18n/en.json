@@ -1,0 +1,235 @@
+{
+  "meta": {
+    "title": "Golden Heroes: Magic Adventure",
+    "shortTitle": "Golden Heroes",
+    "subtitle": "Magic Adventure"
+  },
+  "language": {
+    "uk": "🇺🇦 Українська",
+    "en": "🇬🇧 English",
+    "label": "Language"
+  },
+  "menu": {
+    "play": "Play",
+    "heroes": "Heroes",
+    "levels": "Levels",
+    "stickers": "Stickers",
+    "settings": "Settings",
+    "music": "Music",
+    "sound": "Sound",
+    "continue": "Continue",
+    "playAgain": "Play Again",
+    "nextLevel": "Next",
+    "home": "Home",
+    "pause": "Pause",
+    "chooseHero": "Choose Your Hero",
+    "fullscreen": "Fullscreen",
+    "endless": "Endless Adventure",
+    "back": "Back",
+    "loading": "Preparing magic..."
+  },
+  "heroes": {
+    "rumi": {
+      "name": "Rumi",
+      "title": "Golden Light Star"
+    },
+    "mira": {
+      "name": "Mira",
+      "title": "Fire Dance Hero"
+    },
+    "zoey": {
+      "name": "Zoey",
+      "title": "Starlight Dash"
+    },
+    "selected": "Selected!",
+    "accessories": "Accessories"
+  },
+  "weapons": {
+    "golden_sword": {
+      "name": "Magical Sword"
+    },
+    "fire_glaive": {
+      "name": "Fire Glaive"
+    },
+    "star_blades": {
+      "name": "Star Blades"
+    }
+  },
+  "abilities": {
+    "golden_wave": {
+      "name": "Golden Wave",
+      "desc": "Unleashes a shining wave of golden light!"
+    },
+    "fire_tornado": {
+      "name": "Fire Tornado",
+      "desc": "Spins a joyful whirlwind of flowers, hearts, and stars!"
+    },
+    "star_rain": {
+      "name": "Star Rain",
+      "desc": "Summons a bright shower of magical stars!"
+    },
+    "golden_power": {
+      "name": "Golden Power",
+      "desc": "All three heroines dance together and fill the sky with gold!"
+    },
+    "ready": "MAGIC READY!",
+    "teamReady": "GOLDEN POWER!"
+  },
+  "difficulty": {
+    "title": "Difficulty",
+    "little_star": {
+      "name": "Little Star",
+      "desc": "Made for age 4+: gentle pace, magic shield, and helper"
+    },
+    "magic_hero": {
+      "name": "Magic Hero",
+      "desc": "Fun adventure with three hearts and lively creatures"
+    },
+    "super_star": {
+      "name": "Super Star",
+      "desc": "Faster musical action and extra golden combos"
+    }
+  },
+  "levels": {
+    "title": "Adventure Map",
+    "locked": "Complete the previous world",
+    "1": {
+      "name": "Rainbow Garden",
+      "subtitle": "Flowers, butterflies, and your first magic"
+    },
+    "2": {
+      "name": "Cloud Kingdom",
+      "subtitle": "Soar high through fluffy clouds!"
+    },
+    "3": {
+      "name": "Magic Forest",
+      "subtitle": "Glowing mushrooms and special powers"
+    },
+    "4": {
+      "name": "Candy Land",
+      "subtitle": "Candy castles and playful bounces"
+    },
+    "5": {
+      "name": "Crystal Castle",
+      "subtitle": "Meet the friendly Crystal Guardian"
+    },
+    "6": {
+      "name": "Underwater Dreams",
+      "subtitle": "Colorful coral, bubbles, and magical swimming"
+    },
+    "7": {
+      "name": "Star City",
+      "subtitle": "Neon streets and concert lights"
+    },
+    "8": {
+      "name": "Dragon Island",
+      "subtitle": "Funny dragons and golden treasure"
+    },
+    "9": {
+      "name": "Moon Palace",
+      "subtitle": "Moonlight sparkle and starry skies"
+    },
+    "10": {
+      "name": "Golden Concert",
+      "subtitle": "The grand stage for all three heroines!"
+    }
+  },
+  "enemies": {
+    "fluffy_purple": "Fluffy Puff",
+    "flying_jelly": "Flying Jelly",
+    "cloud_imp": "Cloud Rascal",
+    "bouncing_shroom": "Bouncy Shroom",
+    "funny_dragon": "Funny Dragon",
+    "shadow_bunny": "Shadow Bunny",
+    "dancing_ghost": "Dancing Ghost",
+    "rainbow_blob": "Rainbow Blob",
+    "stone_giant": "Stone Giant",
+    "boss_crystal_guardian": "Crystal Guardian",
+    "boss_golden_maestro": "Golden Maestro"
+  },
+  "tutorial": {
+    "attack": "Tap the screen for magic!",
+    "fly": "Press and hold to fly!",
+    "special": "Tap the big star for special magic!",
+    "swim": "Hold to swim up through the bubbles!",
+    "tapHint": "Tap — Magic • Hold — Fly"
+  },
+  "hud": {
+    "stars": "Stars",
+    "level": "Level",
+    "attack": "Magic",
+    "fly": "Fly",
+    "switchHero": "Hero",
+    "bossIncoming": "A friendly boss approaches!",
+    "shieldProtected": "Magic shield!",
+    "tryAgainGentle": "Let's try again — you've got this!",
+    "paused": "Paused"
+  },
+  "rewards": {
+    "praise": [
+      "Amazing!",
+      "Wonderful!",
+      "You did it!",
+      "Great job!",
+      "You are a star!",
+      "Magical!",
+      "Fantastic!"
+    ],
+    "levelComplete": "Level Complete!",
+    "finaleComplete": "The Golden Concert was magical!",
+    "newSticker": "New Sticker!",
+    "newAccessory": "New Accessory!",
+    "starsEarned": "Stars Collected",
+    "friendsHelped": "Happy Friends",
+    "score": "Score"
+  },
+  "stickers": {
+    "title": "Sticker Album",
+    "collected": "Collected",
+    "sticker_rainbow": "Rainbow Blossom",
+    "sticker_cloud": "Fluffy Cloud",
+    "sticker_mushroom": "Glowing Shroom",
+    "sticker_candy": "Candy Star",
+    "sticker_crystal": "Crystal Heart",
+    "sticker_fish": "Happy Fish",
+    "sticker_neon": "Neon Note",
+    "sticker_dragon": "Friendly Dragon",
+    "sticker_moon": "Moon Lantern",
+    "sticker_crown": "Golden Crown",
+    "sticker_music": "Golden Melody",
+    "sticker_butterfly": "Magic Butterfly",
+    "hint_notes": "Collect 25 musical notes",
+    "hint_stars": "Collect 60 golden stars"
+  },
+  "accessories": {
+    "none": "No Accessory",
+    "flower_crown": "Flower Crown",
+    "star_clips": "Star Hair Clips",
+    "rainbow_bow": "Rainbow Bow",
+    "crystal_wings": "Crystal Wings",
+    "concert_headphones": "Stage Headphones",
+    "golden_tiara": "Golden Tiara"
+  },
+  "settings": {
+    "title": "Settings",
+    "musicVolume": "Music Volume",
+    "sfxVolume": "Sound Effects Volume",
+    "voiceSupport": "Voice Cheer",
+    "reducedMotion": "Reduced Motion",
+    "dedicatedButtons": "Big Magic & Fly Buttons",
+    "fullscreen": "Fullscreen",
+    "customMusic": "Choose music from this device",
+    "customMusicActive": "Active music: {name}",
+    "customMusicDefault": "Original magical soundtrack",
+    "customMusicClear": "Use default music",
+    "customMusicError": "Could not open this audio file. Try an MP3.",
+    "resetProgress": "Reset Progress",
+    "parentGateTitle": "For Parents",
+    "parentGatePrompt": "To reset progress, solve: {a} + {b} =",
+    "parentGateConfirm": "Confirm",
+    "parentGateCancel": "Cancel",
+    "resetDone": "Progress reset!",
+    "on": "On",
+    "off": "Off"
+  }
+}

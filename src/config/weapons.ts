@@ -1,0 +1,43 @@
+import type { WeaponConfig } from '../types';
+
+export const WEAPON_CONFIGS: Record<string, WeaponConfig> = {
+  golden_sword: {
+    id: 'golden_sword',
+    heroId: 'rumi',
+    nameKey: 'weapons.golden_sword.name',
+    kind: 'sword',
+    comboHits: 3,
+    damage: 2,
+    arcRadius: 120,
+    autoAim: true,
+    boomerang: false,
+    trailColor: 0xffd84d,
+    sparkleColor: 0xc285ff,
+  },
+  fire_glaive: {
+    id: 'fire_glaive',
+    heroId: 'mira',
+    nameKey: 'weapons.fire_glaive.name',
+    kind: 'glaive',
+    comboHits: 3,
+    damage: 2,
+    arcRadius: 155,
+    autoAim: true,
+    boomerang: false,
+    trailColor: 0xff5fa8,
+    sparkleColor: 0xffb347,
+  },
+  star_blades: {
+    id: 'star_blades',
+    heroId: 'zoey',
+    nameKey: 'weapons.star_blades.name',
+    kind: 'blades',
+    comboHits: 3,
+    damage: 1.5,
+    arcRadius: 100,
+    autoAim: true,
+    boomerang: true,
+    trailColor: 0x4df4ff,
+    sparkleColor: 0xffe875,
+  },
+};

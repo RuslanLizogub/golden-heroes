@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#3c1b7a" />
+    <meta
+      name="description"
+      content="Золоті героїні: Магічна пригода — яскрава дитяча музична фентезі-гра українською та англійською мовами. / Golden Heroes: Magic Adventure — a joyful musical fantasy browser game for children."
+    />
+    <meta property="og:title" content="Золоті героїні: Магічна пригода | Golden Heroes: Magic Adventure" />
+    <meta
+      property="og:description"
+      content="Чарівна музична пригода з трьома героїнями, польотами, зірочками та веселою магією для дітей від 4 років."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Золоті героїні: Магічна пригода</title>
+  </head>
+  <body>
+    <div id="game-shell">
+      <div id="game-container" role="application" aria-label="Золоті героїні: Магічна пригода"></div>
+      <input
+        id="custom-music-input"
+        type="file"
+        accept="audio/mpeg,audio/mp3,audio/*"
+        aria-hidden="true"
+        tabindex="-1"
+        style="display: none"
+      />
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
