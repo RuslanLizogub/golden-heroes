@@ -163,7 +163,11 @@
     "bossIncoming": "A friendly boss approaches!",
     "shieldProtected": "Magic shield!",
     "tryAgainGentle": "Let's try again — you've got this!",
-    "paused": "Paused"
+    "paused": "Paused",
+    "controlsHelpDesktop": "✨ Click / Space — Magic   •   🦋 Hold / ↑ W — Fly   •   ⭐ E — Special   •   👑 Golden Power   •   👧 1-3 — Hero   •   ⏸ Esc",
+    "controlsHelpDesktopSwim": "✨ Click / Space — Magic   •   🐠 Hold / ↑ W — Swim   •   ⭐ E — Special   •   👑 Golden Power   •   👧 1-3 — Hero   •   ⏸ Esc",
+    "controlsHelpMobile": "✨ Tap — Magic  •  🦋 Hold — Fly  •  ⭐ Special  •  👑 Golden Power",
+    "controlsHelpMobileSwim": "✨ Tap — Magic  •  🐠 Hold — Swim  •  ⭐ Special  •  👑 Golden Power"
   },
   "rewards": {
     "praise": [

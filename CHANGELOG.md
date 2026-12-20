@@ -2,6 +2,11 @@
 
 All notable changes to **Golden Heroes: Magic Adventure** are documented here.
 
+## [1.0.1] - 2026-12-20
+
+### Added
+- Persistent bottom in-game controls help bar in Ukrainian and English showing tap/click/keyboard actions (Magic, Fly/Swim, Special, Golden Power, Hero Switch, Pause) with responsive layout for desktop and mobile viewports.
+
 ## [1.0.0] - 2026-12-20
 
 ### Added

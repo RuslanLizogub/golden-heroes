@@ -392,7 +392,54 @@ export class GameScene extends Phaser.Scene {
       this.registerUiArea(atkX, btnY, btnW + 10, btnH + 10);
     }
 
+    // 8. Persistent Bottom Controls Help Bar (clear, visual, non-intrusive)
+    this.buildControlsHelpBar(uiScale);
+
     this.redrawAbilityMeters();
+  }
+
+  private buildControlsHelpBar(uiScale: number): void {
+    const { width, height } = this.scale;
+    const hasDedicated = saveManager.get().accessibility.showDedicatedButtons;
+    const isWide = width >= 920 && !hasDedicated;
+
+    const helpKey = this.level.isUnderwater
+      ? isWide
+        ? 'hud.controlsHelpDesktopSwim'
+        : 'hud.controlsHelpMobileSwim'
+      : isWide
+        ? 'hud.controlsHelpDesktop'
+        : 'hud.controlsHelpMobile';
+
+    const leftReserve = hasDedicated ? Math.round(300 * uiScale) : 16;
+    const rightReserve = Math.round(145 * uiScale);
+    const availableW = Math.max(220, width - leftReserve - rightReserve);
+    const barCenterX = leftReserve + availableW / 2;
+    const barY = height - Math.max(22, 24 * uiScale);
+
+    const fontSize = Math.max(11, Math.round((isWide ? 15 : 13) * uiScale));
+    const helpText = this.add
+      .text(0, 0, i18n.t(helpKey), {
+        fontFamily: 'Nunito, Fredoka, sans-serif',
+        fontSize: `${fontSize}px`,
+        fontStyle: 'bold',
+        color: '#fff8d6',
+        align: 'center',
+        wordWrap: { width: availableW - 28 },
+      })
+      .setOrigin(0.5);
+
+    const pillW = Math.min(availableW, helpText.width + Math.round(30 * uiScale));
+    const pillH = Math.max(30, helpText.height + Math.round(12 * uiScale));
+
+    const container = this.add.container(barCenterX, barY).setDepth(72);
+    const bg = this.add.graphics();
+    bg.fillStyle(0x200c45, 0.78);
+    bg.fillRoundedRect(-pillW / 2, -pillH / 2, pillW, pillH, pillH / 2);
+    bg.lineStyle(2, 0xffd23f, 0.72);
+    bg.strokeRoundedRect(-pillW / 2, -pillH / 2, pillW, pillH, pillH / 2);
+
+    container.add([bg, helpText]);
   }
 
   private showLevelIntroBanner(): void {
